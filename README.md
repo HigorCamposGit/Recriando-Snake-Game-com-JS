@@ -43,7 +43,7 @@ git clone https://github.com/HigorCamposGit/Recriando-Snake-Game-com-JS.git
 # Acesse a pasta do projeto
 cd Recriando-Snake-Game-com-JS
 
-# Abra o index.html no navegador de sua preferência
+> Abra o index.html no navegador de sua preferência
 
 ---
 📝 Licença
