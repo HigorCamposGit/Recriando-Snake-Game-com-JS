@@ -35,9 +35,9 @@ snake/
 ├── index.html
 └── README.md
 ```
-🚀 Como Executar Localmente
+🚀 #Como Executar Localmente
 Bash
-# Clone este repositório
+Clone este repositório
 git clone https://github.com/HigorCamposGit/Recriando-Snake-Game-com-JS.git
 
 # Acesse a pasta do projeto
