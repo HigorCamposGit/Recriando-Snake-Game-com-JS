@@ -1,4 +1,4 @@
-# 🐍 Snake
+# 🐍 Recriando o Jogo da Cobrinha com JavaScript
 
 Recriação moderna do clássico jogo da cobrinha inspirado nos celulares Nokia antigos, desenvolvida com **HTML5 Canvas**, **CSS3** e **JavaScript puro**.
 
