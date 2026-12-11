@@ -38,10 +38,10 @@ snake/
 🚀 Como Executar Localmente
 Bash
 # Clone este repositório
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+git clone https://github.com/HigorCamposGit/Recriando-Snake-Game-com-JS.git
 
 # Acesse a pasta do projeto
-cd seu-repositorio
+cd Recriando-Snake-Game-com-JS
 
 # Abra o index.html no navegador de sua preferência
 
@@ -58,3 +58,13 @@ function update(event) {
     const key = event.key;
     // ... restante do seu código atual
 ```
+---
+
+## 🤝 Conecte-se Comigo
+
+<p align="center">
+  <img src="https://github.com/HigorCamposGit.png" width="100px" style="border-radius: 50%;" alt="Foto de Higor de Campos" /><br />
+  <b>Projeto atualizado por:</b> <a href="https://github.com/HigorCamposGit">Higor de Campos</a>
+</p>
+
+---
